@@ -1,0 +1,177 @@
+.employee-form-modal {
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.employee-form-modal .modal-body {
+    padding: var(--spacing-lg);
+}
+
+/* Image Upload */
+.image-upload-group {
+    margin-bottom: var(--spacing-xl);
+}
+
+.image-upload-container {
+    display: flex;
+    gap: var(--spacing-lg);
+    align-items: flex-start;
+}
+
+.image-preview {
+    width: 100px;
+    height: 100px;
+    border-radius: var(--radius-lg);
+    background: var(--bg-tertiary);
+    border: 2px dashed var(--border-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.remove-image-btn {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: var(--radius-full);
+    background: var(--accent-danger);
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    transition: all var(--transition-fast);
+}
+
+.remove-image-btn:hover {
+    background: var(--accent-danger-hover);
+    transform: scale(1.1);
+}
+
+.upload-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xs);
+    color: var(--text-muted);
+    font-size: var(--font-size-xs);
+}
+
+.upload-icon {
+    font-size: 1.5rem;
+    opacity: 0.5;
+}
+
+.image-upload-actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.file-input {
+    display: none;
+}
+
+.upload-hint {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+    margin: 0;
+}
+
+/* Required Field */
+.required {
+    color: var(--accent-danger);
+}
+
+/* Radio Group */
+.radio-group {
+    display: flex;
+    gap: var(--spacing-lg);
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    cursor: pointer;
+}
+
+.radio-option input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--accent-primary);
+    cursor: pointer;
+}
+
+.radio-label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+
+.radio-option:has(input:checked) .radio-label {
+    color: var(--text-primary);
+}
+
+/* Status Toggle */
+.status-group {
+    margin-bottom: 0;
+}
+
+.status-toggle {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.status-label {
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+}
+
+.status-label.active {
+    color: var(--accent-success);
+}
+
+.status-label.inactive {
+    color: var(--text-muted);
+}
+
+/* Date Input */
+input[type="date"] {
+    color-scheme: dark;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.7);
+    cursor: pointer;
+}
+
+/* Form Footer */
+.employee-form-modal .modal-footer {
+    gap: var(--spacing-md);
+}
+
+@media (max-width: 480px) {
+    .image-upload-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .radio-group {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+}
